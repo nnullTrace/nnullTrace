@@ -1,26 +1,41 @@
-# 🧠 Nhi | SOC Analyst in Training
-Aspiring SOC Analyst with a background in **analysis, investigation, and high-pressure communication environments**.
-Experienced in identifying patterns, handling sensitive information, and working through complex real-world scenarios.
+# 🧠 Nhi | SOC Analyst (Security Operations Focus)
+
+Aspiring **Security Operations (SOC) L1 Analyst**, applying structured investigation and analytical thinking to security scenarios.
+
+Experience includes **OSINT investigations** and **risk analysis (GRC perspective)**, supporting a broader understanding of threats, behavior, and business impact.
+
+Background in **analysis, investigation, and high-pressure environments**, with strong ability to identify patterns, handle sensitive information, and work from incomplete data to actionable insights.
+
 
 ## 🔍 What I Do
-* Analyze logs and security alerts to identify suspicious behavior
-* Investigate incidents and determine root cause
-* Differentiate between True Positive and False Positive alerts
-* Apply structured thinking to support incident response
+* Analyze security scenarios and identify suspicious behavior
+* Investigate alerts and determine potential root causes
+* Differentiate between True Positive and False Positive cases
+* Apply structured thinking to support incident investigation
 
-## 🚀 Featured Work: Incident Lab Series
-Simulating real-world security scenarios and handling them using a SOC workflow.
-* VPN login anomaly investigation (false positive analysis)
-* Malware delivery via disguised files
-* Suspicious user and network activity
 
-Each case includes:
-* Findings
-* Timeline
-* Impact assessment
-* Response actions
+## 🚀 Featured Work
+
+### 🔵 SOC (Core Focus - In Progress)
+
+Applying SOC workflows to analyze and investigate security scenarios
+
+### 🟣 OSINT Investigations
+
+* Analyzing real-world online activity and behavioral patterns
+* Identifying risk indicators across social media platforms
+* Correlating data from multiple sources to uncover insights
+
+
+### 🟡 Risk Analysis (GRC Perspective)
+
+* Identifying governance gaps and potential risk scenarios
+* Evaluating business impact and control weaknesses
+* Understanding security beyond technical incidents
+
 
 ## 🛠️ Technical Toolkit
+
 | Category   | Tools                            |
 | ---------- | -------------------------------- |
 | OS         | Kali Linux, Ubuntu               |
@@ -29,26 +44,29 @@ Each case includes:
 | Scripting  | Basic Bash                       |
 | Workflow   | GitHub, Structured Documentation |
 
+
 ## 💼 Professional Experience (Transferable to Cybersecurity)
+
 ### 🎧 English–Vietnamese Interpreter (US-based operations)
+
 * Handled sensitive real-time communications across **legal, healthcare, prison, and social services domains**
 * Interpreted complex cases involving **mental health, abuse, and critical incidents**
 * Maintained accuracy, confidentiality, and composure under pressure
-* Extracted key information quickly from ambiguous or incomplete context
+* Extracted key information from ambiguous and incomplete context
 
-👉 Skills applied to SOC:
+👉 Applied to SOC:
 * Fast information processing
-* Handling high-stress incidents
+* High-pressure incident handling
 * Attention to detail & accuracy
 
+
 ### 📚 IELTS Instructor & Head Teacher (7+ years)
-* Analyzed student performance patterns to identify **root causes of skill gaps**
-* Designed targeted learning strategies based on behavioral and cognitive patterns
-* Developed **teaching systems, guidelines, and evaluation frameworks**
-* Built and managed structured learning environments (Google Classroom)
+* Analyzed performance patterns to identify **root causes of skill gaps**
+* Designed structured systems, guidelines, and evaluation frameworks
+* Built and managed learning workflows (Google Classroom)
 * Detected inconsistencies such as plagiarism and AI-generated content
 
-👉 Skills applied to SOC:
+👉 Applied to SOC:
 * Pattern recognition
 * Root cause analysis
 * System thinking & process building
@@ -62,23 +80,26 @@ Each case includes:
 * Psychological First Aid (Coursera)
 * OSINT Foundations (TCM Security)
 * Trace Labs OSINT Certification (OSINT Combine)
-* Currently preparing for CompTIA Security+
+* Preparing for CompTIA Security+
+
 
 ## 🌐 Languages
-Bilingual (ENG–VIET):
 * Vietnamese (Native)
 * English (Professional Working Proficiency)
 
+
 ## 📈 Current Focus
-* Building SOC-style investigation portfolio
-* Strengthening log analysis and detection skills
-* Practicing real-world incident handling
+* Expanding SOC investigation portfolio
+* Strengthening log analysis and detection capabilities
+* Developing structured incident investigation workflows
 * Preparing for CompTIA Security+
+
 
 ## 🧩 Mindset
 * Question everything
 * Focus on root cause, not assumptions
 * Work from incomplete data to actionable insight
+
 
 ## 📫 Connect
 * LinkedIn: https://www.linkedin.com/in/nhi-nguyen-539988199/
