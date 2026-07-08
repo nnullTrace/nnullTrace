@@ -1,98 +1,172 @@
-# 🧠 Nhi | SOC Analyst (Security Operations Focus)
+# 🧠 Nhi | Operations & IT Support Portfolio
 
-Aspiring **Security Operations (SOC) L1 Analyst**, applying structured investigation and analytical thinking to security scenarios.
+Aspiring Operations / IT Support professional with a background in International Business, remote professional communication, project management, cybersecurity fundamentals, and structured documentation.
 
-Experience includes **OSINT investigations** and **risk analysis (GRC perspective)**, supporting a broader understanding of threats, behavior, and business impact.
+I am interested in roles involving operations support, implementation support, workflow documentation, application support, business process analysis, and technology-enabled operations.
 
-Background in **analysis, investigation, and high-pressure environments**, with strong ability to identify patterns, handle sensitive information, and work from incomplete data to actionable insights.
+My experience includes handling sensitive information, working in high-pressure remote environments, analyzing incomplete context, identifying patterns, and turning complex information into clear, structured outputs.
 
+---
 
 ## 🔍 What I Do
-* Analyze security scenarios and identify suspicious behavior
-* Investigate alerts and determine potential root causes
-* Differentiate between True Positive and False Positive cases
-* Apply structured thinking to support incident investigation
 
+* Analyze workflows, scenarios, and operational issues
+* Document processes, gaps, risks, and next steps clearly
+* Support structured investigation and issue resolution
+* Review information for accuracy, consistency, and completeness
+* Apply IT, cybersecurity, and project management fundamentals to business and operational contexts
+
+---
 
 ## 🚀 Featured Work
 
-### 🔵 SOC (Core Focus - In Progress)
+### 🔵 Operations & Workflow Documentation
 
-Applying SOC workflows to analyze and investigate security scenarios
+Creating structured documentation to support business and operational processes.
 
-### 🟣 OSINT Investigations
+Focus areas:
 
-* Analyzing real-world online activity and behavioral patterns
-* Identifying risk indicators across social media platforms
-* Correlating data from multiple sources to uncover insights
+* SOP-style documentation
+* Workflow analysis
+* Issue tracking
+* Process improvement notes
+* Task and status tracking
+* Gap identification
 
+---
 
-### 🟡 Risk Analysis (GRC Perspective)
+### 🟢 IT & Application Support Foundations
 
-* Identifying governance gaps and potential risk scenarios
-* Evaluating business impact and control weaknesses
-* Understanding security beyond technical incidents
+Building practical understanding of technical support and application workflows.
 
+Focus areas:
 
-## 🛠️ Technical Toolkit
+* Basic troubleshooting
+* User/account issues
+* Web and mobile application support concepts
+* Ticket writing and escalation notes
+* Root cause analysis
+* Clear issue documentation
 
-| Category   | Tools                            |
-| ---------- | -------------------------------- |
-| OS         | Kali Linux, Ubuntu               |
-| Networking | TCP/IP, Nmap, Wireshark          |
-| Security   | SIEM (Labs), Log Analysis        |
-| Scripting  | Basic Bash                       |
-| Workflow   | GitHub, Structured Documentation |
+---
 
+### 🟣 Cybersecurity & Risk Awareness
 
-## 💼 Professional Experience (Transferable to Cybersecurity)
+Applying cybersecurity fundamentals to understand operational risk, security awareness, and structured investigation.
 
-### 🎧 English–Vietnamese Interpreter (US-based operations)
+Focus areas:
 
-* Handled sensitive real-time communications across **legal, healthcare, prison, and social services domains**
-* Interpreted complex cases involving **mental health, abuse, and critical incidents**
-* Maintained accuracy, confidentiality, and composure under pressure
-* Extracted key information from ambiguous and incomplete context
+* Security scenario analysis
+* Log and alert review in lab environments
+* True Positive vs False Positive reasoning
+* Risk identification
+* Confidentiality and data handling
+* Basic network and security concepts
 
-👉 Applied to SOC:
+---
+
+### 🟡 OSINT & Research
+
+Using structured research methods to gather, compare, and evaluate information from multiple sources.
+
+Focus areas:
+
+* Online research
+* Pattern identification
+* Source comparison
+* Risk indicators
+* Documentation of findings
+* Working from incomplete information
+
+---
+
+## 🛠️ Technical & Operations Toolkit
+
+| Category | Tools / Skills |
+|---|---|
+| Office & Documentation | Google Workspace, Microsoft Word, Excel, PowerPoint, Google Sheets |
+| Project & Workflow | Google Project Management, task tracking, SOP documentation, status updates |
+| IT Foundations | TCP/IP basics, basic troubleshooting, user support concepts |
+| Security Foundations | Google Cybersecurity, SIEM labs, log analysis basics, risk awareness |
+| Research | OSINT basics, structured research, information validation |
+| Systems | Windows, Kali Linux, Ubuntu |
+| Technical Tools | Nmap, Wireshark, basic Bash |
+| Collaboration | GitHub, structured documentation, remote communication |
+
+---
+
+## 💼 Professional Experience
+
+### 🎧 English–Vietnamese Interpreter  
+**Remote / US-based operations**
+
+* Handled sensitive real-time communication across healthcare, legal, social services, insurance, education, and administrative contexts.
+* Maintained accuracy, confidentiality, neutrality, and professionalism in high-pressure situations.
+* Processed complex information quickly and communicated meaning clearly between multiple parties.
+* Worked with incomplete or ambiguous context while identifying key details and clarifying meaning.
+* Followed structured procedures and maintained quality in a remote work environment.
+
+**Transferable strengths:**
+
+* High attention to detail
 * Fast information processing
-* High-pressure incident handling
-* Attention to detail & accuracy
+* Confidential information handling
+* Clear communication
+* Accuracy under pressure
+* Structured problem-solving
 
+---
 
-### 📚 IELTS Instructor & Head Teacher (7+ years)
-* Analyzed performance patterns to identify **root causes of skill gaps**
-* Designed structured systems, guidelines, and evaluation frameworks
-* Built and managed learning workflows (Google Classroom)
-* Detected inconsistencies such as plagiarism and AI-generated content
+### 📚 IELTS Instructor & Head Teacher  
+**Education / Academic Operations**
 
-👉 Applied to SOC:
+* Designed structured learning materials, guidelines, and evaluation frameworks.
+* Analyzed student performance patterns to identify skill gaps and improvement areas.
+* Managed academic workflows using digital tools such as Google Classroom.
+* Created clear documentation, feedback, and learning support materials.
+* Identified inconsistencies in student work, including plagiarism and AI-generated content.
+
+**Transferable strengths:**
+
+* Documentation and process building
 * Pattern recognition
 * Root cause analysis
-* System thinking & process building
-* Investigation mindset
+* Quality review
+* Workflow organization
+* Clear written explanation
+
+---
 
 ## 🎓 Education & Certifications
+
 * Bachelor’s Degree in International Business
-* IELTS 8.0 (C1)
-* Google Cybersecurity Certificate
+* IELTS 8.0 / C1 English Proficiency
 * Google Project Management Certificate
-* Psychological First Aid (Coursera)
-* OSINT Foundations (TCM Security)
-* Trace Labs OSINT Certification (OSINT Combine)
+* Google Cybersecurity Certificate
+* Medical Terminology I – Rice University / Coursera
+* Psychological First Aid – Coursera
+* Hotel Front Office Operations – Dubai College of Tourism
+* OSINT Foundations – TCM Security
+* Trace Labs OSINT Certification – OSINT Combine
 * Preparing for CompTIA Security+
 
+---
 
 ## 🌐 Languages
-* Vietnamese (Native)
-* English (Professional Working Proficiency)
 
+* Vietnamese – Native
+* English – Professional Working Proficiency
+
+---
 
 ## 📈 Current Focus
-* Expanding SOC investigation portfolio
-* Strengthening log analysis and detection capabilities
-* Developing structured incident investigation workflows
-* Preparing for CompTIA Security+
+
+* Building an operations and IT support portfolio
+* Strengthening workflow documentation and issue tracking skills
+* Practicing application support and troubleshooting scenarios
+* Improving Excel / Google Sheets for operations tracking
+* Developing structured documentation for implementation and support workflows
+* Continuing cybersecurity fundamentals as a supporting skill
 
 
 ## 🧩 Mindset
